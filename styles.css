@@ -1414,10 +1414,10 @@ a {
 
 /* Real-photo presentation and scroll motion */
 .hero-art{isolation:isolate}
-.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.58;filter:saturate(.9) contrast(.94);transform:scale(1.06);transition:transform 1.2s cubic-bezier(.2,.7,.2,1),opacity .4s ease}
-.hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(26,67,53,.28),rgba(241,201,149,.24) 50%,rgba(78,50,77,.28));z-index:0}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;filter:none;transform:scale(1.02);transition:transform 1.2s cubic-bezier(.2,.7,.2,1),opacity .4s ease}
+.hero-art:after{display:none}
 .hero-art>*:not(.hero-photo){z-index:1}
-.hero-art .sun,.hero-art .cloud,.hero-art .skyline{opacity:.28}
+.hero-art .sun,.hero-art .cloud,.hero-art .skyline{display:none}
 .hero-label{display:none}
 .city-card{min-height:190px;padding:0 14px 14px;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate;overflow:hidden;background:#204435;color:#fff}
 .city-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .35s ease}
